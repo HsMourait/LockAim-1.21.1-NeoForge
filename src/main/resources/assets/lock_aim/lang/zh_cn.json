@@ -1,0 +1,42 @@
+{
+  "key.categories.lock_aim": "锁定瞄准",
+  "key.lock_aim.lock": "锁定至最近的实体",
+
+  "lock_aim.configuration.title": "锁定瞄准 配置",
+
+  "lock_aim.configuration.section.lock_aim-client.toml": "客户端配置",
+  "lock_aim.configuration.section.lock_aim-client.toml.title": "客户端配置",
+
+  "lock_aim.configuration.mode": "模式",
+  "lock_aim.configuration.mode.tooltip": "抓取模式：在以玩家为中心的空间内无限制的锁定\n辅助模式：仅锁定准星附近的目标",
+  "lock_aim.configuration.mode.GRAB": "抓取模式",
+  "lock_aim.configuration.mode.ASSIST": "辅助模式",
+
+  "lock_aim.configuration.grabSearchMode": "抓取-搜索模式",
+  "lock_aim.configuration.grabSearchMode.tooltip": "距离最近：选择距离玩家最近的实体\n准星方向：选择最接近准星的实体",
+  "lock_aim.configuration.grabSearchMode.NEAREST": "距离最近",
+  "lock_aim.configuration.grabSearchMode.CROSSHAIR": "准星方向",
+
+  "lock_aim.configuration.grabSearchRadius": "抓取-搜索距离",
+  "lock_aim.configuration.grabSearchRadius.tooltip": "限制锁定的范围",
+
+  "lock_aim.configuration.grabObstacleCheck": "抓取-障碍物检查",
+  "lock_aim.configuration.grabObstacleCheck.tooltip": "启用时，不会锁定\u201C不该看见\u201D的目标",
+
+  "lock_aim.configuration.assistSearchAngle": "辅助-锁定角度",
+  "lock_aim.configuration.assistSearchAngle.tooltip": "目标位于准星此偏移角度内才触发辅助瞄准",
+
+  "lock_aim.configuration.assistSearchRadius": "辅助-搜索距离",
+  "lock_aim.configuration.assistSearchRadius.tooltip": "限制锁定的范围",
+
+  "lock_aim.configuration.assistObstacleCheck": "辅助-障碍物检查",
+  "lock_aim.configuration.assistObstacleCheck.tooltip": "启用时，不会锁定\u201C不该看见\u201D的目标",
+
+  "lock_aim.configuration.listMode": "名单模式",
+  "lock_aim.configuration.listMode.tooltip": "黑名单：排除名单内的实体\n白名单：仅锁定名单内的实体",
+  "lock_aim.configuration.listMode.BLACKLIST": "黑名单",
+  "lock_aim.configuration.listMode.WHITELIST": "白名单",
+
+  "lock_aim.configuration.entityList": "名单设置",
+  "lock_aim.configuration.entityList.tooltip": "按注册名过滤实体"
+}

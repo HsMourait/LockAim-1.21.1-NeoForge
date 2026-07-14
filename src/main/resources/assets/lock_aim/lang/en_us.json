@@ -1,0 +1,42 @@
+{
+  "key.categories.lock_aim": "Lock Aim",
+  "key.lock_aim.lock": "Lock onto nearest entity",
+
+  "lock_aim.configuration.title": "Lock Aim Configs",
+
+  "lock_aim.configuration.section.lock_aim-client.toml": "Lock Aim Client Config",
+  "lock_aim.configuration.section.lock_aim-client.toml.title": "Lock Aim Client Config",
+
+  "lock_aim.configuration.mode": "Mode",
+  "lock_aim.configuration.mode.tooltip": "Grab: lock onto entities freely around the player\nAssist: only lock onto targets near the crosshair",
+  "lock_aim.configuration.mode.GRAB": "Grab",
+  "lock_aim.configuration.mode.ASSIST": "Assist",
+
+  "lock_aim.configuration.grabSearchMode": "Grab-Search Mode",
+  "lock_aim.configuration.grabSearchMode.tooltip": "NEAREST: select the entity closest to the player\nCROSSHAIR: select the entity closest to the crosshair",
+  "lock_aim.configuration.grabSearchMode.NEAREST": "Nearest",
+  "lock_aim.configuration.grabSearchMode.CROSSHAIR": "Crosshair",
+
+  "lock_aim.configuration.grabSearchRadius": "Grab-Search Distance",
+  "lock_aim.configuration.grabSearchRadius.tooltip": "Limit the lock range in blocks",
+
+  "lock_aim.configuration.grabObstacleCheck": "Grab-Obstacle Check",
+  "lock_aim.configuration.grabObstacleCheck.tooltip": "When enabled, will not target entities you shouldn't see",
+
+  "lock_aim.configuration.assistSearchAngle": "Assist-Lock Angle",
+  "lock_aim.configuration.assistSearchAngle.tooltip": "Target must be within this angle from the crosshair",
+
+  "lock_aim.configuration.assistSearchRadius": "Assist-Search Distance",
+  "lock_aim.configuration.assistSearchRadius.tooltip": "Limit the lock range in blocks",
+
+  "lock_aim.configuration.assistObstacleCheck": "Assist-Obstacle Check",
+  "lock_aim.configuration.assistObstacleCheck.tooltip": "When enabled, will not target entities you shouldn't see",
+
+  "lock_aim.configuration.listMode": "List Mode",
+  "lock_aim.configuration.listMode.tooltip": "BLACKLIST: exclude listed entities\nWHITELIST: only target listed entities",
+  "lock_aim.configuration.listMode.BLACKLIST": "Blacklist",
+  "lock_aim.configuration.listMode.WHITELIST": "Whitelist",
+
+  "lock_aim.configuration.entityList": "Entity List",
+  "lock_aim.configuration.entityList.tooltip": "Entity registry names to filter"
+}
