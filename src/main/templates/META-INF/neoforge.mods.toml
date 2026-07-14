@@ -45,7 +45,7 @@ logoFile="lockaim.png"
 authors="${mod_authors}"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''${mod_description}'''
+description='''Added an auxiliary aiming module with two locking modes, allowing you to achieve certain automated gameplay mechanics. \nHowever, please do not use it in unauthorized multiplayer games.\n添加了一个具有两种锁定模式的辅助瞄准模块，使您能够实现某些自动化游戏机制。\n但是，请不要在未经授权的多人游戏中使用它。'''
 
 # The [[accessTransformers]] block allows you to declare where your AT file is.
 # If this block is omitted, a fallback attempt will be made to load an AT from META-INF/accesstransformer.cfg
